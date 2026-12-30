@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Title" xml:space="preserve"><value>Brick Train Controller</value></data>
+  <data name="Introduction" xml:space="preserve"><value>Import a JSON configuration for each train. Device connections and controls are not available yet.</value></data>
+  <data name="Import" xml:space="preserve"><value>Import or update train</value></data>
+  <data name="EmptyState" xml:space="preserve"><value>No trains loaded.</value></data>
+  <data name="PickTitle" xml:space="preserve"><value>Select a train configuration</value></data>
+  <data name="ErrorTitle" xml:space="preserve"><value>Configuration error</value></data>
+  <data name="ErrorFormat" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="TrainFormat" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="DeviceFormat" xml:space="preserve"><value>Device: {0} ({1})</value></data>
+  <data name="DriveFormat" xml:space="preserve"><value>Drive: {0}</value></data>
+  <data name="LightsFormat" xml:space="preserve"><value>Lights: {0}</value></data>
+  <data name="Inverted" xml:space="preserve"><value>inverted</value></data>
+  <data name="Remove" xml:space="preserve"><value>Remove invalid file</value></data>
+  <data name="RemovePrompt" xml:space="preserve"><value>Remove the saved file '{0}'? This cannot be undone.</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="AvailableDevices" xml:space="preserve"><value>Nearby devices</value></data>
+  <data name="ScanDescription" xml:space="preserve"><value>Scan for supported Bluetooth devices. Manually configured devices are not discoverable.</value></data>
+  <data name="Scan" xml:space="preserve"><value>Scan for devices</value></data>
+  <data name="Scanning" xml:space="preserve"><value>Scanning for devices...</value></data>
+  <data name="ScanInitial" xml:space="preserve"><value>Start a scan to find nearby devices.</value></data>
+  <data name="ScanNoDevices" xml:space="preserve"><value>No supported devices found.</value></data>
+  <data name="ScanComplete" xml:space="preserve"><value>Scan complete.</value></data>
+  <data name="ScanInterrupted" xml:space="preserve"><value>Scan stopped. Start another scan to refresh the list.</value></data>
+  <data name="ScanFailed" xml:space="preserve"><value>Device scan failed. Check Bluetooth and permissions, then try again.</value></data>
+  <data name="BluetoothOff" xml:space="preserve"><value>Bluetooth is off or unavailable.</value></data>
+  <data name="BluetoothPermissionDenied" xml:space="preserve"><value>Bluetooth permission was not granted.</value></data>
+  <data name="DiscoveredDevice" xml:space="preserve"><value>{0}&#10;Type: {1}&#10;Address: {2}</value></data>
+  <data name="UnnamedDevice" xml:space="preserve"><value>Unnamed device</value></data>
+</root>

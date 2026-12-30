@@ -73,21 +73,27 @@ namespace BrickController2.Droid.PlatformServices.BluetoothLE
         {
             try
             {
-                var leScanner = new BluetoothLEScanner(scanCallback);
+                using var leScanner = new BluetoothLEScanner(scanCallback);
                 var settingsBuilder = new ScanSettings.Builder()?
                     .SetCallbackType(ScanCallbackType.AllMatches)?
                     .SetScanMode(global::Android.Bluetooth.LE.ScanMode.LowLatency);
-
-                _bluetoothAdapter?.BluetoothLeScanner?.StartScan(null, settingsBuilder?.Build(), leScanner);
-
-                var tcs = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
-                using (token.Register(() =>
+                var nativeScanner = _bluetoothAdapter?.BluetoothLeScanner;
+                if (nativeScanner is null)
                 {
-                    _bluetoothAdapter?.BluetoothLeScanner?.StopScan(leScanner);
-                    tcs.TrySetResult(true);
-                }))
+                    return false;
+                }
+
+                var stopped = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
+                using var registration = token.Register(() => stopped.TrySetResult(true));
+                nativeScanner.StartScan(null, settingsBuilder?.Build(), leScanner);
+                try
                 {
-                    return await tcs.Task;
+                    var completed = await Task.WhenAny(stopped.Task, leScanner.Failure);
+                    return await completed;
+                }
+                finally
+                {
+                    nativeScanner.StopScan(leScanner);
                 }
             }
             catch (Exception)

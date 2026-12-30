@@ -16,6 +16,11 @@
   <ItemGroup>
     <ProjectReference Include="..\BrickController2.Tools\BrickController2.Tools.csproj" />
     <ProjectReference Include="..\BrickController2\BrickController2.csproj" />
+    <ProjectReference Include="..\..\BrickTrainController.Core\BrickTrainController.Core.csproj" />
   </ItemGroup>
-	
+
+  <ItemGroup>
+    <Content Include="..\..\BrickTrainController\Resources\Raw\example-train.json" Link="example-train.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
 </Project>

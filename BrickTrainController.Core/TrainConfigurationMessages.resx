@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="RequiredTrain" xml:space="preserve"><value>The configuration must be a train object.</value></data>
+  <data name="RequiredId" xml:space="preserve"><value>A train id is required.</value></data>
+  <data name="RequiredName" xml:space="preserve"><value>A train name is required.</value></data>
+  <data name="RequiredDevices" xml:space="preserve"><value>At least one device is required.</value></data>
+  <data name="RequiredDrive" xml:space="preserve"><value>At least one drive output is required.</value></data>
+  <data name="InvalidDevice" xml:space="preserve"><value>A device cannot be null.</value></data>
+  <data name="RequiredDeviceId" xml:space="preserve"><value>Each device needs an id.</value></data>
+  <data name="RequiredDeviceType" xml:space="preserve"><value>Each device needs a type.</value></data>
+  <data name="RequiredDeviceAddress" xml:space="preserve"><value>Each device needs an address.</value></data>
+  <data name="DuplicateDevice" xml:space="preserve"><value>The device id '{0}' is duplicated.</value></data>
+  <data name="InvalidOutput" xml:space="preserve"><value>An output mapping cannot be null.</value></data>
+  <data name="RequiredOutputDevice" xml:space="preserve"><value>Each output mapping needs a device id.</value></data>
+  <data name="RequiredOutputName" xml:space="preserve"><value>Each output mapping needs an output name.</value></data>
+  <data name="UnknownDevice" xml:space="preserve"><value>Output mapping references unknown device '{0}'.</value></data>
+  <data name="DuplicateOutput" xml:space="preserve"><value>Output '{1}' on device '{0}' is mapped more than once.</value></data>
+  <data name="DuplicateTrain" xml:space="preserve"><value>The train id '{0}' exists in more than one file.</value></data>
+  <data name="ResolveErrors" xml:space="preserve"><value>Resolve the stored configuration errors before importing another file.</value></data>
+</root>

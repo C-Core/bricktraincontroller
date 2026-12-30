@@ -22,4 +22,8 @@
     <Deploy />
   </Project>
   <Project Path="BrickController2/BrickController2/BrickController2.csproj" />
+  <Project Path="BrickTrainController.Core/BrickTrainController.Core.csproj" />
+  <Project Path="BrickTrainController/BrickTrainController.csproj">
+    <Deploy Solution="Debug|x64" />
+  </Project>
 </Solution>

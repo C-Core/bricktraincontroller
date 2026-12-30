@@ -1,0 +1,18 @@
+{
+  "id": "freight-train",
+  "name": "Freight train",
+  "devices": [
+    {
+      "id": "hub",
+      "type": "PoweredUp",
+      "address": "replace-with-device-identifier"
+    }
+  ],
+  "drive": [
+    { "device": "hub", "output": "A", "inverted": false },
+    { "device": "hub", "output": "B", "inverted": true }
+  ],
+  "lights": [
+    { "device": "hub", "output": "C" }
+  ]
+}

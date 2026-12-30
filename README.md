@@ -2,6 +2,20 @@
 
 Cross platform mobile application for controlling your creations using a bluetooth gamepad.
 
+## Brick Train Controller
+
+`BrickTrainController` is a separate MAUI app for Windows and Android. Set it as the startup project in Visual Studio and select the Windows or Android target to run it. Device connections and controls are not implemented.
+
+### Discover nearby devices
+
+Choose **Scan for devices** on the start page. The app scans for ten seconds and lists recognized nearby Bluetooth devices with their type and address; Android may ask for Bluetooth or location permissions. Turn on the device and put it in discovery mode first. Scanning is limited to recognizable advertisements supported by BrickController, so devices that require manual configuration (including some Mould King and PowerBox devices) and non-Bluetooth devices will not appear. Results are not saved and do not imply that a connection is active. Addresses may differ between platforms or change for some devices.
+
+### Train configurations
+
+Create a JSON file for each train, using [example-train.json](BrickTrainController/Resources/Raw/example-train.json) as a starting point. Set a unique train `id` and `name`, then list devices with unique `id`, `type`, and `address` values. Each `drive` or optional `lights` entry refers to a device ID and an output; `inverted` defaults to `false`. At least one device and one drive output are required, and an output cannot be assigned twice. Device types, addresses and output names are not yet checked against hardware capabilities.
+
+Choose **Import or update train** in the app and select the file using the system picker (on Android, make the file available through Files first). The app saves a private copy and loads it on startup. Reimport a file with the same train ID to replace that train's saved configuration; editing the original file alone does not update the copy. Invalid imports leave saved configurations unchanged. Errors in stored files are displayed, and the affected copies can be removed from the app before importing again. The example is not automatically imported and its device address must be replaced.
+
 ## Documentation
 
 See the [user guide](doc/en/README.md) for help on [devices](doc/en/README.md#devices) and [pages](doc/en/README.md#pages) of the app. Other languages are listed in [doc/README.md](doc/README.md). The same help is available inside the app.
